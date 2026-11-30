@@ -1,0 +1,161 @@
+.sec1-cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.534), black);
+}
+
+.sec1-cover .sec1-cover-text .cat {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    color: rgb(255, 255, 255);
+    background-color: #FF6800;
+}
+
+.sec1-cover .sec1-cover-text {
+    top: 150px;
+    right: 200px;
+}
+
+
+.sec1-cover .sec1-cover-text h1 {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 75px;
+    color: rgb(255, 255, 255);
+}
+
+.sec1-cover .sec1-cover-text .article-author {
+    background-color: rgba(50, 49, 49, 0.266);
+    border-color: rgba(60, 60, 60, 0.111);
+}
+
+.sec1-cover .sec1-cover-text .article-author .job {
+    color: rgba(128, 128, 128, 0.703);
+
+}
+
+.sec1-cover .sec1-cover-text .article-author img {
+    width: 50px;
+    height: 50px;
+}
+
+
+.sec2-articles-page {
+  background-color: #0b0b0b;
+  color: #e5e5e5;
+}
+
+.text-orange {
+  color: #ff6b00;
+}
+
+.text-light-muted {
+  color: #b5b5b5;
+}
+
+.extra-small {
+  font-size: 0.75rem;
+}
+
+.lead-text {
+  color: #f3f3f3;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  border-right: 3px solid #ff6b00;
+  padding-right: 1rem;
+}
+
+.article-heading {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.article-paragraph {
+  color: #cfcfcf;
+  line-height: 1.9;
+  font-size: 0.98rem;
+}
+
+.info-box {
+  background-color: #141414;
+  border: 1px solid #242424;
+}
+
+.newsletter-box {
+  background: linear-gradient(180deg, rgba(255, 107, 0, 0.08) 0%, #141414 100%);
+  border: 1px solid rgba(255, 107, 0, 0.25);
+}
+
+.newsletter-icon {
+  width: 44px;
+  height: 44px;
+  background-color: rgba(255, 107, 0, 0.14);
+}
+
+.meta-card {
+  background-color: #1b1b1b;
+  border: 1px solid #262626;
+}
+
+.toc-link {
+  display: block;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.6rem;
+  color: #a3a3a3;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.25s ease;
+}
+
+.toc-link:hover,
+.toc-link.active {
+  background-color: rgba(255, 107, 0, 0.14);
+  color: #ff6b00;
+  font-weight: 600;
+}
+
+.share-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background-color: #1c1c1c;
+  border: 1px solid #2c2c2c;
+  color: #d4d4d4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+.share-btn:hover {
+  background-color: #ff6b00;
+  border-color: #ff6b00;
+  color: #ffffff;
+}
+
+.author-avatar {
+  width: 72px;
+  height: 72px;
+  flex-shrink: 0;
+}
+
+.btn-orange {
+  background-color: #ff6b00;
+  color: #ffffff;
+  border: none;
+  transition: background-color 0.25s ease;
+}
+
+.btn-orange:hover {
+  background-color: #e05c00;
+  color: #ffffff;
+}
+
+@media (min-width: 992px) {
+  .sidebar-sticky {
+    position: sticky;
+    top: 24px;
+  }
+}

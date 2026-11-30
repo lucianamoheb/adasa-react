@@ -1,0 +1,160 @@
+.FooterLetter{
+background-color: #FC5900;
+width: 40px;
+height: 40px;
+}
+
+.FooterLetter P{
+font-size: 20px;
+font-weight: 700;
+line-height: 28px;
+color: rgb(255, 255, 255);    
+}
+
+.rightTextHeader
+{
+font-size: 20px;
+font-weight: 700;
+line-height: 28px;
+color: rgb(255, 255, 255);
+}
+
+.FooterRightText,
+.FooterLeftText{
+font-size: 14px;
+font-weight: 400;
+line-height: 22.75px;
+color: oklch(0.556 0 0);
+}
+
+.FooterYoutube,
+.FooterLinkedin,
+.FooterGithub,
+.FooterXTwitter
+{
+    border: 1px solid oklch(0.556 0 0);
+    width: 40px;
+    transition: all .2s .1s ease-in-out;
+}
+
+.FooterYoutube .fa-youtube,
+.FooterLinkedin .fa-linkedin,
+.FooterGithub .fa-github,
+.FooterXTwitter .fa-x-twitter
+{
+    color:oklch(0.556 0 0) ;
+    font-size: 18px;
+}
+
+.FooterYoutube:hover,
+.FooterLinkedin:hover,
+.FooterGithub:hover,
+.FooterXTwitter:hover
+{
+    background-color: #FF5F00;
+}
+
+.FooterYoutube:hover .fa-youtube,
+.FooterLinkedin:hover .fa-linkedin,
+.FooterGithub:hover .fa-github,
+.FooterXTwitter:hover .fa-x-twitter
+{
+color: white;
+}
+.FooterHeaderRightMiddle,
+.FooterHeaderLeftMiddle,
+.FooterHeaderLeft
+{
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+color: rgb(255, 255, 255);
+}
+
+.FooterHeaderRightMiddle::before,
+.FooterHeaderLeftMiddle::before,
+.FooterHeaderLeft::before
+{
+    content: "";
+    display: inline-block;
+    width: 30px;
+    height: 2px;
+    background:linear-gradient(to right,#FC5900 ,rgb(229, 172, 4));
+    border-radius: 2px;
+}
+
+.FooterRightMiddleList li,
+.FooterLeftMiddleList li
+{
+    list-style: none;
+    color: oklch(0.556 0 0);
+    line-height: 40px;
+    transition: color .1s .1s ease-in-out;
+}
+.FooterRightMiddleList .fa-angle-left,
+.FooterLeftMiddleList .fa-angle-left
+{
+    color: #FC5900;
+    display: none;
+    transition: display .2s .3s ease-in-out;
+}
+
+.FooterRightMiddleList li:hover,
+.FooterLeftMiddleList li:hover
+{
+color: #FC5900;
+}
+
+.FooterRightMiddleList li:hover .fa-angle-left,
+.FooterLeftMiddleList li:hover .fa-angle-left
+{
+    display: inline;
+}
+
+footer input{
+    border: 2px solid oklch(55.553% 0.00006 271.152 / 0.416) !important;
+    background-color: oklch(35.233% 0.00004 271.152) !important;
+}
+
+footer .form-control:focus{
+    border-color: #FC5900 !important;
+    box-shadow: none;
+}
+
+footer input::placeholder{
+    color: oklch(0.556 0 0) !important;
+}
+
+
+.FooterBtn{
+background-color: #FC5900;
+font-size: 14px;
+font-weight: 600;
+line-height: 20px;
+color: rgb(255, 255, 255);
+transition: translate .1s .1s ease-in-out;
+}
+
+.FooterBtn:hover{
+ translate: 0px -5px;
+}
+
+.emptyBorder{
+    height: 1px;
+    background-color: oklch(55.553% 0.00006 271.152 / 0.526) ;
+}
+
+footer .copyrights p,
+footer .privacy span{
+    font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.439 0 0);
+}
+
+footer .privacy span{
+    transition: color .1s .1s ease-in-out;
+}
+footer .privacy span:hover{
+    color: #FC5900;
+}

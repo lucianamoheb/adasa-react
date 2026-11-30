@@ -1,0 +1,54 @@
+
+.logo .NavIcon img{
+    width: 50px;
+    height: 50px;
+}
+
+.NavIconText .textTop{
+font-size: 20px;
+font-weight: 700;
+line-height: 28px;
+color: white;
+}
+
+.NavIconText .textBottom{
+font-size: 12px;
+font-weight: 400;
+line-height: 16px;
+color: oklab(0.75 0.102507 0.151596 / 0.8);
+}
+
+.NavBarLink.nav-link{
+font-size: 14px;
+font-weight: 500;
+line-height: 20px;
+color: oklab(0.975983 0.0000418206 0.000018435);
+}
+
+.NavBarMagnifier{
+color: oklab(0.975983 0.0000418206 0.000018435);
+transition: all .1s .1s ease;
+}
+
+.NavBarMagnifier:hover{
+    color:oklab(0.75 0.102507 0.151596 / 0.8);
+    
+}
+
+.NavBarLeft{
+    background-color: #EE5F0F;
+
+}
+
+.NavBarLeftText{
+    font-size: 14px;
+font-weight: 600;
+line-height: 20px;
+color: rgb(255, 255, 255);
+}
+
+.NavBarMiddle{
+    border: 1px solid rgba(149, 150, 150, 0.375);
+
+}
+

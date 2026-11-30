@@ -1,0 +1,86 @@
+.allCard.card{
+    background-color: #161616;
+}
+.allCard .category{
+    top: 10px;
+    right: 10px;
+}
+.allCard .category span{
+font-size: 12px;
+font-weight: 600;
+line-height: 16px;
+color: rgb(255, 255, 255);
+}
+
+.allCard.card .time-date{
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.556 0 0);
+}
+
+.allCard.card .card-title{
+
+font-size: 20px;
+font-weight: 700;
+line-height: 25px;
+color: #fff;
+transition: color .1s .1s ease-in-out;
+}
+
+
+.allCard.card .card-text
+{
+font-size: 14px;
+font-weight: 400;
+line-height: 22.75px;
+color: oklch(0.708 0 0);
+}
+
+.allCard.card .line{
+    height: 1px;
+    background-color: rgba(128, 128, 128, 0.221);
+}
+
+.allCard.card .footer-right img{
+    width: 50px;
+    height: 50px;
+}
+
+.allCard.card .footer-right .footer-author-name
+{
+font-size: 14px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(255, 255, 255);
+}
+
+.allCard.card .footer-right .footer-author-role{
+font-size: 12px;
+font-weight: 400;
+line-height: 16px;
+color: oklch(0.556 0 0);
+}
+
+.allCard.card .footer-left .arrow-circle{
+    border: 1px solid #ef61029b;
+    background-color: #ff6a0028;
+    transition: color .1s .1s ease-in-out;
+}
+
+.allCard.card .footer-left .arrow-circle .fa-angle-left{
+    color: #FF6900;
+    transition: color .1s .1s ease-in-out;
+}
+
+.allCard.card:hover .footer-left .arrow-circle .fa-angle-left{
+    color: white;
+}
+
+.allCard.card:hover .arrow-circle{
+    background-color: #FF6900;
+}
+
+.allCard.card:hover .card-title{
+    color: #FF6900;
+}

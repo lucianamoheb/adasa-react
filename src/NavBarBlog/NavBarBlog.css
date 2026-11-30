@@ -1,0 +1,7 @@
+.NavBarBloglinks:hover{
+border-color: #7B1609;
+}
+
+.NavBarBloglinks{
+    transition: border-color .1s .1s ease-in-out;
+}
